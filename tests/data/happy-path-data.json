@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Jan Novak",
+    "firstName": "Jan",
+    "lastName": "Novak",
+    "street": "Testovaci 12",
+    "city": "Praha",
+    "zipCode": "11000",
+    "birthDate": "1990-01-01",
+    "expectedBirthDate": "Jan 1, 1990",
+    "email": "jan.novak@example.com",
+    "phone": "123456789"
+  },
+  {
+    "name": "Eva Svobodova",
+    "firstName": "Eva",
+    "lastName": "Svobodova",
+    "street": "Hlavni 5",
+    "city": "Brno",
+    "zipCode": "60200",
+    "birthDate": "1985-06-15",
+    "expectedBirthDate": "Jun 15, 1985",
+    "email": "eva.svobodova@example.com",
+    "phone": "987654321"
+  }
+]
