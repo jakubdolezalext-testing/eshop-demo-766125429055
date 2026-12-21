@@ -1,0 +1,34 @@
+[
+  {
+    "name": "headphones and mouse",
+    "items": [
+      {
+        "position": 1,
+        "quantity": 2,
+        "price": 150
+      },
+      {
+        "position": 2,
+        "quantity": 1,
+        "price": 30
+      }
+    ],
+    "expectedCartTotal": 330
+  },
+  {
+    "name": "monitor and storage",
+    "items": [
+      {
+        "position": 3,
+        "quantity": 1,
+        "price": 300
+      },
+      {
+        "position": 4,
+        "quantity": 2,
+        "price": 120
+      }
+    ],
+    "expectedCartTotal": 540
+  }
+]
